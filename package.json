@@ -1,0 +1,23 @@
+{
+    "name": "kafka-ui-app",
+    "version": "1.0.0",
+    "description": "Single-window app that resumes local Kafka on start and pauses on quit.",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dist": "electron-builder --mac"
+    },
+    "build": {
+        "appId": "com.yourname.kafka-ui-app",
+        "mac": {
+            "target": [
+                "zip"
+            ],
+            "category": "public.app-category.developer-tools"
+        }
+    },
+    "devDependencies": {
+        "electron": "^32.0.0",
+        "electron-builder": "^24.0.0"
+    }
+}
